@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engineering Portfolio | B.Tech ECE Student</title>
+  <meta name="description" content="Personal portfolio of a B.Tech Electronics and Communication Engineering student exploring embedded systems, IoT, electronics and programming.">
+  <meta name="author" content="Kisanu Pal">
+  <meta name="theme-color" content="#07090d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Engineering Ideas Into Reality.">
+  <meta property="og:description" content="B.Tech ECE student passionate about electronics, embedded systems and programming.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307090d'/%3E%3Cpath d='M8 16h5l3-7 4 14 3-7h3' fill='none' stroke='%2322d3ee' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="brand" aria-label="Back to top">
+        <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M3 16h6l3-9 5 18 3-9h9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span id="brandName">Your Name</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#learning">Learning</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="dot"></span> B.Tech ECE Student &middot; India</p>
+          <h1 class="reveal">Engineering Ideas <span class="grad">Into Reality.</span></h1>
+          <p class="lead reveal">I'm an Electronics and Communication Engineering student passionate about technology, electronics, programming, and understanding how things work.</p>
+          <p class="status reveal"><span class="mono">&gt;</span> Currently exploring electronics, embedded systems and programming<span class="cursor" aria-hidden="true">_</span></p>
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+            <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <svg viewBox="0 0 480 480" class="circuit" role="img" focusable="false">
+            <defs>
+              <radialGradient id="chipGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#22d3ee" stop-opacity=".35"/>
+                <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="chipFill" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#101826"/>
+                <stop offset="100%" stop-color="#0a0f18"/>
+              </linearGradient>
+            </defs>
+            <circle cx="240" cy="240" r="200" fill="url(#chipGlow)"/>
+
+            <!-- traces -->
+            <g class="traces" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M190 200 H120 L90 170 H30"/>
+              <path d="M190 240 H20"/>
+              <path d="M190 280 H110 L80 310 H30"/>
+              <path d="M190 320 H150 L120 350 V430"/>
+              <path d="M290 200 H360 L390 170 H450"/>
+              <path d="M290 240 H460"/>
+              <path d="M290 280 H370 L400 310 H450"/>
+              <path d="M290 320 H330 L360 350 V430"/>
+              <path d="M210 190 V120 L180 90 V30"/>
+              <path d="M270 190 V100 L300 70 V30"/>
+              <path d="M210 290 V380 L240 410 V455"/>
+            </g>
+            <g class="pulses" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M190 200 H120 L90 170 H30" style="--d:0s"/>
+              <path d="M190 240 H20" style="--d:.8s"/>
+              <path d="M190 280 H110 L80 310 H30" style="--d:1.6s"/>
+              <path d="M190 320 H150 L120 350 V430" style="--d:2.2s"/>
+              <path d="M290 200 H360 L390 170 H450" style="--d:.4s"/>
+              <path d="M290 240 H460" style="--d:1.2s"/>
+              <path d="M290 280 H370 L400 310 H450" style="--d:2s"/>
+              <path d="M290 320 H330 L360 350 V430" style="--d:2.6s"/>
+              <path d="M210 190 V120 L180 90 V30" style="--d:1s"/>
+              <path d="M270 190 V100 L300 70 V30" style="--d:1.8s"/>
+              <path d="M210 290 V380 L240 410 V455" style="--d:.2s"/>
+            </g>
+
+            <!-- nodes -->
+            <g class="nodes">
+              <circle cx="30" cy="170" r="5"/><circle cx="20" cy="240" r="5"/><circle cx="30" cy="310" r="5"/>
+              <circle cx="120" cy="430" r="5"/><circle cx="450" cy="170" r="5"/><circle cx="460" cy="240" r="5"/>
+              <circle cx="450" cy="310" r="5"/><circle cx="360" cy="430" r="5"/><circle cx="180" cy="30" r="5"/>
+              <circle cx="300" cy="30" r="5"/><circle cx="240" cy="455" r="5"/>
+            </g>
+
+            <!-- chip -->
+            <g class="chip">
+              <rect x="190" y="190" width="100" height="100" rx="10" fill="url(#chipFill)" stroke="#22d3ee" stroke-width="1.5"/>
+              <rect x="204" y="204" width="72" height="72" rx="5" fill="none" stroke="#3b82f6" stroke-opacity=".6" stroke-dasharray="3 4"/>
+              <text x="240" y="236" text-anchor="middle" class="chip-t1">ECE</text>
+              <text x="240" y="256" text-anchor="middle" class="chip-t2">MCU</text>
+            </g>
+
+            <!-- signal wave -->
+            <g class="wave-box" transform="translate(120 12)">
+              <rect width="240" height="0" fill="none"/>
+            </g>
+          </svg>
+
+          <div class="scope" aria-hidden="true">
+            <svg viewBox="0 0 400 60" preserveAspectRatio="none">
+              <g class="scope-wave">
+                <path d="M0 30 Q25 -5 50 30 T100 30 T150 30 T200 30 T250 30 T300 30 T350 30 T400 30 T450 30 T500 30 T550 30 T600 30 T650 30 T700 30 T750 30 T800 30"/>
+              </g>
+            </svg>
+            <span class="mono scope-label">SIGNAL &middot; LIVE</span>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag mono">01 / About</p>
+          <h2>About Me</h2>
+        </header>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>I'm a first-year B.Tech student in Electronics and Communication Engineering. I enjoy exploring the intersection of hardware and software, experimenting with microcontrollers, understanding electronic circuits, and learning programming.</p>
+            <p>I'm particularly interested in embedded systems, IoT, electronics, computer technology and scientific problem-solving.</p>
+            <p>My goal is to develop practical engineering skills by building real-world projects and continuously learning new technologies.</p>
+          </div>
+          <aside class="about-card reveal" aria-label="Quick facts">
+            <h3 class="mono">// quick_facts</h3>
+            <dl>
+              <div><dt>Program</dt><dd>B.Tech &middot; ECE</dd></div>
+              <div><dt>College</dt><dd>GMIT</dd></div>
+              <div><dt>Location</dt><dd>India</dd></div>
+              <div><dt>Focus</dt><dd>Embedded &middot; IoT &middot; Electronics</dd></div>
+              <div><dt>Mode</dt><dd>Building &amp; learning</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section alt" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag mono">02 / Skills</p>
+          <h2>Technical Skills</h2>
+          <p class="section-sub">Honest levels, updated as I grow. Beginner is beginner, learning is learning.</p>
+        </header>
+        <div class="skills-grid" id="skillsGrid"></div>
+        <noscript><p class="noscript">Enable JavaScript to view this section.</p></noscript>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag mono">03 / Projects</p>
+          <h2>Projects</h2>
+          <p class="section-sub">Work in progress, shown as it really is.</p>
+        </header>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section alt" id="achievements">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag mono">04 / Achievements</p>
+          <h2>Achievements</h2>
+        </header>
+        <div class="ach-grid" id="achGrid"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag mono">05 / Education</p>
+          <h2>Education</h2>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- LEARNING -->
+    <section class="section alt" id="learning">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag mono">06 / Learning</p>
+          <h2>Currently Learning</h2>
+          <p class="section-sub">Select a topic to see why it interests me.</p>
+        </header>
+        <div class="learn-wrap reveal">
+          <div class="chips" id="chips" role="tablist" aria-label="Learning topics"></div>
+          <div class="learn-panel" id="learnPanel" role="tabpanel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-tag mono">07 / Contact</p>
+          <h2>Get In Touch</h2>
+          <p class="section-sub">Open to conversations about electronics, embedded systems and learning opportunities.</p>
+        </header>
+        <div class="contact-card reveal">
+          <ul class="contact-list" id="contactList"></ul>
+          <div class="social-row" id="socialRow"></div>
+          <p class="contact-note" id="contactNote" hidden>Contact links are placeholders. Add yours in the <code>CONFIG.contact</code> block of <code>script.js</code>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="tagline">Designed with curiosity. Built with engineering.</p>
+      <p class="copy">&copy; <span id="year">2026</span> <span id="footerName">Your Name</span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Project details dialog -->
+  <dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+    <div class="modal-inner">
+      <button class="modal-close" id="modalClose" aria-label="Close details">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
